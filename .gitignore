@@ -1,0 +1,43 @@
+# Environment variables
+.env
+.env.*
+
+# Python Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.cpython-*.pyc
+
+# Local Vector Store & DBs
+vector_db/
+chroma_db/
+*.db
+*.sqlite3
+
+# Audio / Video downloads & generated chunks
+downloades/
+downloads/
+*.wav
+*.mp3
+*.mp4
+*.mkv
+*.m4a
+*.webm
+*.part
+*.ytdl
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
